@@ -288,7 +288,6 @@ prefix,family,asn,carrier,role,confidence,holder
 115.42.222.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
 115.42.251.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
 115.42.255.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
-115.66.33.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
 115.66.56.0/21,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
 116.12.128.0/17,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
 116.12.137.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
@@ -699,9 +698,11 @@ prefix,family,asn,carrier,role,confidence,holder
 203.208.207.0/24,ipv4,7473,singtel,carrier-core,registry-name,SINGTEL-AS-AP - Singapore Telecommunications Ltd
 220.232.57.0/24,ipv4,7473,singtel,carrier-core,registry-name,SINGTEL-AS-AP - Singapore Telecommunications Ltd
 2001:c10::/32,ipv6,7473,singtel,carrier-core,registry-name,SINGTEL-AS-AP - Singapore Telecommunications Ltd
+2001:c10:ff11::/48,ipv6,7473,singtel,carrier-core,registry-name,SINGTEL-AS-AP - Singapore Telecommunications Ltd
 2001:c10:ff14::/48,ipv6,7473,singtel,carrier-core,registry-name,SINGTEL-AS-AP - Singapore Telecommunications Ltd
 2001:c10:ff1b::/48,ipv6,7473,singtel,carrier-core,registry-name,SINGTEL-AS-AP - Singapore Telecommunications Ltd
 2001:c10:ff1c::/48,ipv6,7473,singtel,carrier-core,registry-name,SINGTEL-AS-AP - Singapore Telecommunications Ltd
+2001:c10:ff24::/48,ipv6,7473,singtel,carrier-core,registry-name,SINGTEL-AS-AP - Singapore Telecommunications Ltd
 2404:1000:1::/48,ipv6,7473,singtel,carrier-core,registry-name,SINGTEL-AS-AP - Singapore Telecommunications Ltd
 2404:1000:2::/48,ipv6,7473,singtel,carrier-core,registry-name,SINGTEL-AS-AP - Singapore Telecommunications Ltd
 2a05:a884:de20::/48,ipv6,7473,singtel,carrier-core,registry-name,SINGTEL-AS-AP - Singapore Telecommunications Ltd
@@ -900,6 +901,10 @@ prefix,family,asn,carrier,role,confidence,holder
 2400:d801:7b80::/41,ipv6,9506,singtel,fixed-broadband,registry-name,SINGTEL-FIBRE - Singtel Fibre Broadband
 2400:d801:7c10::/44,ipv6,9506,singtel,fixed-broadband,registry-name,SINGTEL-FIBRE - Singtel Fibre Broadband
 2400:d801:7c80::/41,ipv6,9506,singtel,fixed-broadband,registry-name,SINGTEL-FIBRE - Singtel Fibre Broadband
+2400:d801:8110::/44,ipv6,9506,singtel,fixed-broadband,registry-name,SINGTEL-FIBRE - Singtel Fibre Broadband
+2400:d801:8180::/41,ipv6,9506,singtel,fixed-broadband,registry-name,SINGTEL-FIBRE - Singtel Fibre Broadband
+2400:d801:8210::/44,ipv6,9506,singtel,fixed-broadband,registry-name,SINGTEL-FIBRE - Singtel Fibre Broadband
+2400:d801:8280::/41,ipv6,9506,singtel,fixed-broadband,registry-name,SINGTEL-FIBRE - Singtel Fibre Broadband
 2400:d801:9d10::/44,ipv6,9506,singtel,fixed-broadband,registry-name,SINGTEL-FIBRE - Singtel Fibre Broadband
 2400:d801:9d80::/41,ipv6,9506,singtel,fixed-broadband,registry-name,SINGTEL-FIBRE - Singtel Fibre Broadband
 2400:d801:9e10::/44,ipv6,9506,singtel,fixed-broadband,registry-name,SINGTEL-FIBRE - Singtel Fibre Broadband
@@ -1151,6 +1156,7 @@ prefix,family,asn,carrier,role,confidence,holder
 119.234.121.0/24,ipv4,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
 119.234.122.0/24,ipv4,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
 119.234.123.0/24,ipv4,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
+119.234.124.0/24,ipv4,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
 180.255.128.0/17,ipv4,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
 180.255.129.0/24,ipv4,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
 202.78.56.0/24,ipv4,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
@@ -1188,6 +1194,7 @@ prefix,family,asn,carrier,role,confidence,holder
 2400:1c00:190::/44,ipv6,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
 2400:1c00:1a0::/45,ipv6,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
 2400:1c00:1d0::/45,ipv6,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
+2400:1c00:258::/47,ipv6,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
 2400:1c00:25a::/47,ipv6,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
 2400:1c00:25c::/47,ipv6,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
 2400:1c00:25e::/47,ipv6,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
