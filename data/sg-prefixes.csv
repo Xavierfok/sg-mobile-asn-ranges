@@ -109,6 +109,7 @@ prefix,family,asn,carrier,role,confidence,holder
 129.126.0.0/17,ipv4,17547,m1,carrier-core,registry-name,M1NET-SG-AP - M1 NET LTD
 129.126.32.0/22,ipv4,17547,m1,carrier-core,registry-name,M1NET-SG-AP - M1 NET LTD
 129.126.36.0/22,ipv4,17547,m1,carrier-core,registry-name,M1NET-SG-AP - M1 NET LTD
+129.126.128.0/17,ipv4,17547,m1,carrier-core,registry-name,M1NET-SG-AP - M1 NET LTD
 129.126.128.0/20,ipv4,17547,m1,carrier-core,registry-name,M1NET-SG-AP - M1 NET LTD
 129.126.164.0/24,ipv4,17547,m1,carrier-core,registry-name,M1NET-SG-AP - M1 NET LTD
 178.160.128.0/18,ipv4,17547,m1,carrier-core,registry-name,M1NET-SG-AP - M1 NET LTD
@@ -350,6 +351,7 @@ prefix,family,asn,carrier,role,confidence,holder
 118.200.180.0/23,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
 118.200.182.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
 118.200.183.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
+118.200.185.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
 118.200.186.0/23,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
 118.200.189.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
 118.200.191.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
@@ -381,6 +383,8 @@ prefix,family,asn,carrier,role,confidence,holder
 118.201.217.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
 118.201.218.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
 118.201.219.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
+118.201.224.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
+118.201.225.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
 118.201.226.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
 118.201.227.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
 118.201.228.0/24,ipv4,3758,singtel,fixed-broadband,registry-name,SINGNET - SingNet
@@ -1157,6 +1161,7 @@ prefix,family,asn,carrier,role,confidence,holder
 119.234.122.0/24,ipv4,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
 119.234.123.0/24,ipv4,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
 119.234.124.0/24,ipv4,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
+119.234.125.0/24,ipv4,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
 180.255.128.0/17,ipv4,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
 180.255.129.0/24,ipv4,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
 202.78.56.0/24,ipv4,45143,singtel,mobile,observed,SINGTELMOBILE-AS-AP - SINGTEL MOBILE INTERNET SERVICE PROVIDER Singapore
