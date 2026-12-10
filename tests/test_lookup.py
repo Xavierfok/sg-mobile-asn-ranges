@@ -70,11 +70,11 @@ def test_bundled_non_sg(ip):
 
 def test_bundled_dataset_shape():
     ds = load_dataset()
-    roles = {"mobile", "fixed-broadband", "carrier-core", "unknown"}
+    roles = {"mobile", "mixed", "fixed-broadband", "carrier-core", "unknown"}
     for r in ds["asns"]:
         assert r["role"] in roles
         assert r["evidence"], f"AS{r['asn']} has no evidence"
-        assert r["is_mobile"] == (True if r["role"] == "mobile" else None if r["role"] == "unknown" else False)
+        assert r["is_mobile"] == (True if r["role"] == "mobile" else None if r["role"] in ("unknown", "mixed") else False)
 
 
 def test_bundled_copy_matches_data_dir():
@@ -92,3 +92,10 @@ def test_cli_json(capsys):
 
 def test_cli_bad_ip(capsys):
     assert cli_main(["nope"]) == 2
+
+
+def test_mixed_role_is_not_called_mobile_or_non_mobile():
+    from sg_ip_check import Result
+    r = Result(ip="117.20.154.124", found=True, carrier="starhub", carrier_name="StarHub", asn=4657,
+               holder="h", prefix="117.20.128.0/18", role="mixed", is_mobile=None, confidence="observed")
+    assert r.is_mobile is None and "mobile and other traffic" in r.summary

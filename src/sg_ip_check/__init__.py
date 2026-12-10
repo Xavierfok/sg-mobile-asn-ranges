@@ -49,6 +49,8 @@ class Result:
             return f"{self.ip} is not in any Singapore carrier range this dataset tracks"
         what = {True: "a Singapore mobile IP", False: "a Singapore carrier IP, but not a mobile one",
                 None: "a Singapore carrier IP of unconfirmed type"}[self.is_mobile]
+        if self.role == "mixed":
+            what = "a Singapore carrier IP from a network that carries mobile and other traffic"
         return f"{self.ip} is {what} ({self.carrier_name}, AS{self.asn}, {self.prefix})"
 
 

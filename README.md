@@ -4,7 +4,7 @@ Which IP ranges belong to Singapore's mobile networks, and how sure can you be?
 
 This repo lists the ASNs of Singtel, M1, StarHub and Simba, the IPv4 and IPv6
 prefixes each one announces, and a role for each ASN (mobile, fixed broadband,
-carrier core or unknown). Every role comes with the evidence behind it. The
+carrier core, mixed or unknown). Every role comes with the evidence behind it. The
 prefixes are refreshed weekly from public BGP data.
 
 It also ships `sg-ip-check`, a small offline Python library and CLI that
@@ -21,16 +21,18 @@ answers "is this a Singapore mobile IP?" for a single address.
 | AS4773 | M1 | mobile | observed | Registry name `MOBILEONELTD-AS-AP`; real M1 SIMs egressed from it (2026-09-02) |
 | AS17547 | M1 | carrier core | registry name | `M1NET-SG-AP`. Often quoted as "the M1 ASN", but our M1 SIMs did **not** exit here |
 | AS132915 | M1 | fixed broadband | registry name | `MOBILEONELTD-AS-NGNBN` (national fibre network) |
-| AS138345 | StarHub | mobile | registry name | `STARHUB-MOBILE2`, APNIC descr "StarHub Mobile2". Not confirmed with a live SIM |
+| AS138345 | StarHub | mobile | registry name | `STARHUB-MOBILE2`, APNIC descr "StarHub Mobile2". Our StarHub-network SIM did **not** exit here (2026-12-10) |
 | AS9874 | StarHub | mobile | registry name | `STARHUB-MOBILE`, currently announces nothing. Kept so old references resolve |
-| AS4657 | StarHub | carrier core | registry name | `STARHUB-INTERNET` |
+| AS4657 | StarHub | mixed | observed | `STARHUB-INTERNET`, StarHub's main ASN. A StarHub-network SIM on mobile data exited here (2026-12-10), so it carries mobile traffic as well as other traffic. `is_mobile` is `null` |
 | AS55430 | StarHub | fixed broadband | registry name | `STARHUB-NGNBN` (national fibre network) |
 | AS4817 | Simba | unknown | uncertain | `STPL-SG-AP`, Simba Telecom. Simba runs a mobile network, but nothing public says this ASN carries its subscribers |
 
 **Confidence levels.** `observed` means we watched traffic from real SIMs on that
 network leave through that ASN. `registry-name` means the RIR/whois record
 names the ASN's purpose and we are taking it at its word. `uncertain` means
-we could not tell, so `is_mobile` is `null` rather than a guess.
+we could not tell, so `is_mobile` is `null` rather than a guess. The `mixed` role
+means we saw real mobile traffic leave through the ASN, but it also carries
+other traffic, so `is_mobile` is `null` there too.
 
 The full evidence strings are in [`sources/asns.json`](sources/asns.json), and
 they are copied into every record in `data/sg-asns.json`.
@@ -117,7 +119,8 @@ role of the most specific prefix that contains it.
 - **The role is per ASN, not per prefix.** If a carrier routes some mobile
   subscribers out of an ASN we list as carrier core, those addresses will
   show as non-mobile. Only the Singtel and M1 mobile ASNs are confirmed with
-  real SIMs.
+  real SIMs, and StarHub's AS4657 is `mixed` because a StarHub-network SIM
+  exited from it.
 - **This is announced BGP data, not geolocation.** A Singtel prefix is
   registered to Singtel, but that does not prove the device is in Singapore:
   roaming and enterprise links exist.

@@ -79,7 +79,7 @@ def build(sources: dict, fetch=fetch_json) -> dict:
             "asn": entry["asn"],
             "carrier": entry["carrier"],
             "role": entry["role"],
-            "is_mobile": True if entry["role"] == "mobile" else (None if entry["role"] == "unknown" else False),
+            "is_mobile": True if entry["role"] == "mobile" else (None if entry["role"] in ("unknown", "mixed") else False),
             "confidence": entry["confidence"],
             "holder": live["holder"],
             "announced": live["announced"],

@@ -1,5 +1,5 @@
 {
-  "_comment": "Hand-curated. Every entry says WHY it has the role it has. Roles: mobile | fixed-broadband | carrier-core | unknown. Confidence: observed (we saw real mobile traffic exit from this ASN) | registry-name (the RIR/whois record names it as mobile or broadband) | uncertain (we could not confirm the role). The generator only adds announced prefixes; it never changes a role.",
+  "_comment": "Hand-curated. Every entry says WHY it has the role it has. Roles: mobile | mixed (we saw mobile traffic exit from it, but it also carries other traffic) | fixed-broadband | carrier-core | unknown. Confidence: observed (we saw real mobile traffic exit from this ASN) | registry-name (the RIR/whois record names it as mobile or broadband) | uncertain (we could not confirm the role). The generator only adds announced prefixes; it never changes a role.",
   "asns": [
     {
       "asn": 45143,
@@ -76,7 +76,8 @@
       "evidence": [
         "RIPEstat as-overview holder: STARHUB-MOBILE2 - StarHub Ltd",
         "APNIC whois descr: 'StarHub Mobile2'",
-        "Not confirmed with a live StarHub SIM by us"
+        "Not confirmed with a live StarHub SIM by us",
+        "2026-12-10: our StarHub-network test SIM did NOT egress from this ASN (it exited from AS4657)"
       ]
     },
     {
@@ -92,10 +93,11 @@
     {
       "asn": 4657,
       "carrier": "starhub",
-      "role": "carrier-core",
-      "confidence": "registry-name",
+      "role": "mixed",
+      "confidence": "observed",
       "evidence": [
-        "RIPEstat as-overview holder: STARHUB-INTERNET - StarHub Ltd"
+        "RIPEstat as-overview holder: STARHUB-INTERNET - StarHub Ltd",
+        "Observed 2026-12-10: a StarHub-network SIM ('eight' brand, PLMN 525-05) in a phone on mobile data, Wi-Fi off, egressed as 117.20.154.124, inside 117.20.128.0/18 originated by AS4657 (RIPEstat prefix-overview). AS4657 is StarHub's main internet ASN, so it carries mobile AND other traffic: is_mobile stays null"
       ]
     },
     {
